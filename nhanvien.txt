@@ -1,0 +1,3 @@
+A,luong=5000
+B,luong=7000
+C,luong=6000
